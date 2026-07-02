@@ -1,0 +1,41 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Show server.js",
+			"type": "shell",
+			"command": "cd /d d:\\task-manager\\backend\\src && type server.js",
+			"problemMatcher": []
+		},
+		{
+			"label": "Read server file",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend\\src'; Get-Content server.js -Raw",
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect DB and model files",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend\\src'; Get-ChildItem -Recurse -File | Select-Object FullName | Out-String -Width 200",
+			"problemMatcher": []
+		},
+		{
+			"label": "Read DB and user model",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend\\src'; Write-Output '--- db.js ---'; Get-Content config/db.js -Raw; Write-Output '--- User.model.js ---'; Get-Content models/User.model.js -Raw",
+			"problemMatcher": []
+		},
+		{
+			"label": "Inspect package dependencies",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend'; Get-Content package.json -Raw",
+			"problemMatcher": []
+		},
+		{
+			"label": "Start backend server",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend'; npm start",
+			"problemMatcher": []
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start backend server",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend'; npm start",
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify backend start",
+			"type": "shell",
+			"command": "Set-Location 'd:\\task-manager\\backend'; npm start",
+			"problemMatcher": []
+		}
+	]
+}
